@@ -95,8 +95,6 @@ index.html
 
 </body>
 </html>
-developed by: R.Rachanaa
-reg no: 212225040322
 
 ```
 ## OUTPUT
